@@ -80,7 +80,6 @@ Coming from Obsidian? The docs have a page that lists the differences.
 | `addons/SaveManager.lua` | Saving and loading configs |
 | `Example.lua` | A script that uses nearly every element |
 | `docs.html` | The documentation |
-| `test.lua` | Self-check to run in your executor. How to start it is written at the top of the file |
 
 ## Good to know
 
