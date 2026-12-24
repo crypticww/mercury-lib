@@ -1,6 +1,6 @@
 --[[ Mercury example: shows every element ]]
 
-local Repo = "https://raw.githubusercontent.com/YOUR_NAME/YOUR_REPO/main/"
+local Repo = "https://raw.githubusercontent.com/crypticww/mercury-lib/main/"
 local Library, ThemeManager, SaveManager = loadstring(game:HttpGet(Repo .. "loader.lua"))(Repo)
 
 local Options, Toggles = Library.Options, Library.Toggles
